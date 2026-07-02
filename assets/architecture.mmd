@@ -1,0 +1,12 @@
+flowchart LR
+    A[Retail Transactions CSV/XLSX] --> B[Data Cleaning]
+    B --> C[RFM Feature Engineering]
+    C --> D[Log Transform + Scaling]
+    D --> E[K-Means Clustering]
+    D --> F[Hierarchical Baseline]
+    E --> G[Persona Mapping]
+    F --> G
+    G --> H[Marketing Actions]
+    G --> I[Streamlit Dashboard]
+    E --> J[Cluster Artifacts]
+    J --> K[Batch Segment Prediction]

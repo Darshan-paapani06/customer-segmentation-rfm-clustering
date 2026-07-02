@@ -1,0 +1,70 @@
+<svg width="1200" height="680" viewBox="0 0 1200 680" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="RFM customer segmentation architecture diagram">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef2ff"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.16"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker>
+  </defs>
+  <rect width="1200" height="680" rx="24" fill="url(#bg)"/>
+  <text x="60" y="70" font-family="Inter, Arial" font-size="34" font-weight="800" fill="#0f172a">Customer Segmentation RFM Architecture</text>
+  <text x="60" y="108" font-family="Inter, Arial" font-size="17" fill="#475569">From raw retail transactions to actionable customer personas and marketing strategy.</text>
+
+  <g filter="url(#shadow)">
+    <rect x="60" y="170" width="210" height="110" rx="18" fill="#ffffff"/>
+    <text x="90" y="210" font-family="Inter, Arial" font-size="20" font-weight="700" fill="#111827">Transaction Data</text>
+    <text x="90" y="238" font-family="Inter, Arial" font-size="14" fill="#475569">Invoice, customer, date,</text>
+    <text x="90" y="260" font-family="Inter, Arial" font-size="14" fill="#475569">quantity, unit price</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="345" y="170" width="210" height="110" rx="18" fill="#ffffff"/>
+    <text x="375" y="210" font-family="Inter, Arial" font-size="20" font-weight="700" fill="#111827">Data Cleaning</text>
+    <text x="375" y="238" font-family="Inter, Arial" font-size="14" fill="#475569">Remove returns, nulls,</text>
+    <text x="375" y="260" font-family="Inter, Arial" font-size="14" fill="#475569">invalid prices/orders</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="630" y="170" width="210" height="110" rx="18" fill="#ffffff"/>
+    <text x="660" y="210" font-family="Inter, Arial" font-size="20" font-weight="700" fill="#111827">RFM Features</text>
+    <text x="660" y="238" font-family="Inter, Arial" font-size="14" fill="#475569">Recency, Frequency,</text>
+    <text x="660" y="260" font-family="Inter, Arial" font-size="14" fill="#475569">Monetary value</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="915" y="170" width="210" height="110" rx="18" fill="#ffffff"/>
+    <text x="945" y="210" font-family="Inter, Arial" font-size="20" font-weight="700" fill="#111827">Preprocessing</text>
+    <text x="945" y="238" font-family="Inter, Arial" font-size="14" fill="#475569">Log transform and</text>
+    <text x="945" y="260" font-family="Inter, Arial" font-size="14" fill="#475569">standard scaling</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="210" y="390" width="240" height="120" rx="20" fill="#ffffff"/>
+    <text x="245" y="433" font-family="Inter, Arial" font-size="21" font-weight="800" fill="#111827">K-Means Model</text>
+    <text x="245" y="463" font-family="Inter, Arial" font-size="14" fill="#475569">Cluster customers by</text>
+    <text x="245" y="485" font-family="Inter, Arial" font-size="14" fill="#475569">behavioral similarity</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="530" y="390" width="240" height="120" rx="20" fill="#ffffff"/>
+    <text x="565" y="433" font-family="Inter, Arial" font-size="21" font-weight="800" fill="#111827">Persona Engine</text>
+    <text x="565" y="463" font-family="Inter, Arial" font-size="14" fill="#475569">Champions, At-Risk,</text>
+    <text x="565" y="485" font-family="Inter, Arial" font-size="14" fill="#475569">Dormant, Potential</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="850" y="390" width="240" height="120" rx="20" fill="#ffffff"/>
+    <text x="885" y="433" font-family="Inter, Arial" font-size="21" font-weight="800" fill="#111827">Dashboard</text>
+    <text x="885" y="463" font-family="Inter, Arial" font-size="14" fill="#475569">Segment insights, charts,</text>
+    <text x="885" y="485" font-family="Inter, Arial" font-size="14" fill="#475569">CSV export, actions</text>
+  </g>
+
+  <line x1="270" y1="225" x2="340" y2="225" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="555" y1="225" x2="625" y2="225" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="840" y1="225" x2="910" y2="225" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M1020 280 C1020 335 330 335 330 385" fill="none" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="450" y1="450" x2="525" y2="450" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="770" y1="450" x2="845" y2="450" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="60" y="585" width="1080" height="45" rx="14" fill="#e0e7ff"/>
+  <text x="80" y="614" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#3730a3">Output:</text>
+  <text x="145" y="614" font-family="Inter, Arial" font-size="16" fill="#3730a3">clear customer personas, revenue contribution, target campaigns, and export-ready segment tables.</text>
+</svg>

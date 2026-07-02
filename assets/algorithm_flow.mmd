@@ -1,0 +1,12 @@
+flowchart TD
+    S[Start] --> A[Load transaction history]
+    A --> B[Remove cancelled orders, missing CustomerID, invalid price/quantity]
+    B --> C[Calculate TotalPrice = Quantity × UnitPrice]
+    C --> D[Create customer RFM table]
+    D --> E[Transform skewed RFM values using log1p]
+    E --> F[Standardize features]
+    F --> G[Run K-Means clustering]
+    G --> H[Evaluate K using inertia and silhouette]
+    H --> I[Attach cluster labels]
+    I --> J[Translate clusters into business personas]
+    J --> K[Visualize and export marketing segments]

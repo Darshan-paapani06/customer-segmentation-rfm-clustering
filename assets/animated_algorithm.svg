@@ -1,0 +1,54 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated RFM and K-Means clustering algorithm explanation">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#111827" flood-opacity="0.16"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker>
+  </defs>
+  <rect width="1200" height="520" rx="22" fill="#f8fafc"/>
+  <text x="55" y="58" font-family="Inter, Arial" font-size="30" font-weight="800" fill="#0f172a">Animated Algorithm: RFM → K-Means → Personas</text>
+  <text x="55" y="92" font-family="Inter, Arial" font-size="16" fill="#475569">This SVG animates the conceptual pipeline directly inside GitHub README-compatible documentation.</text>
+
+  <g filter="url(#shadow)">
+    <rect id="step1" x="60" y="165" width="170" height="90" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="87" y="200" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#0f172a">1. Transactions</text>
+    <text x="87" y="228" font-family="Inter, Arial" font-size="13" fill="#475569">Invoices + orders</text>
+    <animate xlink:href="#step1" attributeName="stroke" values="#cbd5e1;#2563eb;#cbd5e1" dur="7s" begin="0s" repeatCount="indefinite"/>
+  </g>
+  <line x1="230" y1="210" x2="285" y2="210" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <g filter="url(#shadow)">
+    <rect id="step2" x="295" y="165" width="170" height="90" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="322" y="200" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#0f172a">2. RFM Table</text>
+    <text x="322" y="228" font-family="Inter, Arial" font-size="13" fill="#475569">R, F, M values</text>
+    <animate xlink:href="#step2" attributeName="stroke" values="#cbd5e1;#cbd5e1;#2563eb;#cbd5e1" dur="7s" begin="0s" repeatCount="indefinite"/>
+  </g>
+  <line x1="465" y1="210" x2="520" y2="210" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <g filter="url(#shadow)">
+    <rect id="step3" x="530" y="165" width="170" height="90" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="557" y="200" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#0f172a">3. Scale Data</text>
+    <text x="557" y="228" font-family="Inter, Arial" font-size="13" fill="#475569">Log + standardize</text>
+    <animate xlink:href="#step3" attributeName="stroke" values="#cbd5e1;#cbd5e1;#cbd5e1;#2563eb;#cbd5e1" dur="7s" begin="0s" repeatCount="indefinite"/>
+  </g>
+  <line x1="700" y1="210" x2="755" y2="210" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <g filter="url(#shadow)">
+    <rect id="step4" x="765" y="165" width="170" height="90" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="792" y="200" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#0f172a">4. K-Means</text>
+    <text x="792" y="228" font-family="Inter, Arial" font-size="13" fill="#475569">Assign clusters</text>
+    <animate xlink:href="#step4" attributeName="stroke" values="#cbd5e1;#cbd5e1;#cbd5e1;#cbd5e1;#2563eb;#cbd5e1" dur="7s" begin="0s" repeatCount="indefinite"/>
+  </g>
+  <line x1="935" y1="210" x2="990" y2="210" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <g filter="url(#shadow)">
+    <rect id="step5" x="1000" y="165" width="170" height="90" rx="16" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="1027" y="200" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#0f172a">5. Personas</text>
+    <text x="1027" y="228" font-family="Inter, Arial" font-size="13" fill="#475569">Marketing actions</text>
+    <animate xlink:href="#step5" attributeName="stroke" values="#cbd5e1;#cbd5e1;#cbd5e1;#cbd5e1;#cbd5e1;#2563eb;#cbd5e1" dur="7s" begin="0s" repeatCount="indefinite"/>
+  </g>
+
+  <circle cx="175" cy="355" r="8" fill="#2563eb"><animate attributeName="cx" values="175;380;615;850;1085" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;1;0" dur="7s" repeatCount="indefinite"/></circle>
+  <circle cx="155" cy="385" r="8" fill="#16a34a"><animate attributeName="cx" values="155;360;595;830;1065" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;1;0" dur="7s" repeatCount="indefinite"/></circle>
+  <circle cx="195" cy="385" r="8" fill="#f97316"><animate attributeName="cx" values="195;400;635;870;1105" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;1;0" dur="7s" repeatCount="indefinite"/></circle>
+
+  <text x="60" y="465" font-family="Inter, Arial" font-size="16" fill="#334155">Algorithm idea: group customers with similar purchase recency, order frequency, and spending value; then convert clusters into business personas.</text>
+</svg>

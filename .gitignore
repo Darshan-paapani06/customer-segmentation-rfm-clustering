@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Data & models
+*.xlsx
+*.xls
+*.csv
+!data/sample_transactions.csv
+!data/sample_rfm.csv
+models/*.joblib
+models/*.pkl
+reports/*.csv
+reports/*.json
+reports/*.png
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
