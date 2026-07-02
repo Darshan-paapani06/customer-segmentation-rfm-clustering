@@ -11,6 +11,9 @@ A business-focused customer segmentation system that applies **RFM analysis** an
 This repository is designed as a professional AIML portfolio project: it includes clean source code, modular ML pipeline, cluster evaluation, visual dashboard, tests, architecture diagrams, and recruiter-ready documentation.
 
 ---
+<img width="1360" height="634" alt="Screenshot 2026-07-02 231827" src="https://github.com/user-attachments/assets/3064b59d-8559-4533-909a-db1868239164" />
+<img width="1365" height="628" alt="Screenshot 2026-07-02 231840" src="https://github.com/user-attachments/assets/b9aa2877-51be-43aa-bada-43f70234bf54" />
+<img width="1365" height="632" alt="Screenshot 2026-07-02 231855" src="https://github.com/user-attachments/assets/fd411c21-f1e4-4c70-bdbb-757471515a79" />
 
 ## Executive Summary
 
